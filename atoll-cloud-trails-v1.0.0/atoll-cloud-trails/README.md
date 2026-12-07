@@ -1,7 +1,7 @@
 # Atoll cloud trails
 
 Analysis code for *Low coral atolls make their own afternoon cloud trails* (Andrews-Kidd, submitted to *Geophysical Research Letters*).
-Code archive:  · Data archive: 
+Code archive: 10.5281/zenodo.24938682 · Data archive: 10.5281/zenodo.24938812
 
 ## Files
 

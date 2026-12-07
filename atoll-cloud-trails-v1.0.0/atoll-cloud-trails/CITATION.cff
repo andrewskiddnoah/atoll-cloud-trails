@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this software archive."
 title: "atoll-cloud-trails: analysis code for 'Low coral atolls make their own afternoon cloud trails'"
 version: 1.0.0
-date-released: 2026-12-06
+date-released: 2026-12-08
 license: MIT
 authors:
   - family-names: Andrews-Kidd
@@ -10,7 +10,7 @@ authors:
     affiliation: "School of Mathematics and Statistics, Victoria University of Wellington"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.SOFTWARE_DOI
+    value: 10.5281/zenodo.24938682
     description: "Software archive zenodo"
 keywords:
   - cloud trails
