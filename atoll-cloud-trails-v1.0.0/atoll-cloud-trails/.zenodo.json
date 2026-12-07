@@ -1,0 +1,13 @@
+{
+  "title": "atoll-cloud-trails: analysis code for \"Low coral atolls make their own afternoon cloud trails\"",
+  "upload_type": "software",
+  "description": "<p>Python code that measures afternoon cloud trails behind Pacific atolls in GOES-West imagery, builds the open-ocean null from ghost atolls, and runs the existence, size and fetch tests and the out-of-sample replication reported in the paper. Figures 1-3 of the paper are made by paper_figures.py. The derived data needed to rerun the analysis are archived separately (see related identifiers).</p>",
+  "creators": [
+    {"name": "Andrews-Kidd, Noah", "affiliation": "School of Mathematics and Statistics, Victoria University of Wellington"}
+  ],
+  "license": "MIT",
+  "keywords": ["cloud trails", "atolls", "island convection", "GOES", "tropical Pacific"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.DATA_DOI", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ]
+}
